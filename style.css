@@ -1,0 +1,176 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: #fff8f0;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Header */
+header {
+    background-color: #ffcc33;
+    padding: 22px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav a.active,
+nav a:hover {
+    color: #d35400;
+}
+
+/* Layout */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Home Hero */
+.hero {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.hero img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.hero-text {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    padding: 15px 22px;
+    border-radius: 10px;
+}
+
+/* ✅ ABOUT IMAGE FIX */
+.about-hero {
+    margin-bottom: 30px;
+    border-radius: 14px;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+}
+
+.about-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Cards */
+.card {
+    background-color: #ffffff;
+    padding: 28px;
+    margin-bottom: 28px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+    margin-bottom: 15px;
+    color: #d35400;
+}
+
+/* Menu */
+.menu-list {
+    list-style: none;
+}
+
+.menu-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px dashed #ddd;
+}
+
+/* Image + Text */
+.image-text {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.image-text img {
+    width: 42%;
+    border-radius: 14px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+}
+
+/* Lists */
+.bullet-list {
+    padding-left: 20px;
+}
+
+.bullet-list li {
+    margin-bottom: 10px;
+}
+
+/* Forms */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.contact-form button {
+    background-color: #d35400;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #ff8000;
+}
+
+/* Footer */
+footer {
+    background-color: #ffcc33;
+    text-align: center;
+    padding: 16px;
+    margin-top: 35px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .image-text {
+        flex-direction: column;
+    }
+
+    .image-text img {
+        width: 100%;
+    }
+
+    .hero img {
+        height: 300px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+}
